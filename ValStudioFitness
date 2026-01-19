@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Fitness | Tu Gimnasio</title>
+    <style>
+        /* CSS: El estilo de tu página */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background-color: #1a1a1a;
+            color: white;
+        }
+
+        header {
+            background: rgba(0,0,0,0.9);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        .logo { font-weight: bold; font-size: 24px; color: #ccff00; }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 { font-size: 60px; margin-bottom: 10px; }
+        .hero p { font-size: 20px; color: #ccc; }
+
+        .btn-main {
+            background-color: #ccff00;
+            color: black;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+
+        .section { padding: 80px 20px; text-align: center; }
+
+        .grid-planes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: #252525;
+            padding: 40px;
+            border: 1px solid #333;
+            transition: transform 0.3s;
+        }
+
+        .card:hover { transform: translateY(-10px); border-color: #ccff00; }
+        
+        .precio { font-size: 32px; color: #ccff00; margin: 20px 0; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">IRON FITNESS</div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#planes">Planes</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h1>SIN EXCUSAS</h1>
+        <p>El mejor equipamiento y los mejores entrenadores.</p>
+        <a href="#planes" class="btn-main">EMPEZAR AHORA</a>
+    </section>
+
+    <section class="section" id="planes">
+        <h2>NUESTROS PLANES</h2>
+        <div class="grid-planes">
+            <div class="card">
+                <h3>Básico</h3>
+                <div class="precio">$29/mes</div>
+                <p>Acceso a máquinas<br>Vestidores<br>WiFi gratis</p>
+            </div>
+            <div class="card">
+                <h3>Premium</h3>
+                <div class="precio">$49/mes</div>
+                <p>Acceso total 24/7<br>Clases grupales<br>Plan nutricional</p>
+            </div>
+            <div class="card">
+                <h3>Elite</h3>
+                <div class="precio">$79/mes</div>
+                <p>Todo lo Premium<br>Entrenador personal<br>Acceso a Sauna</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
